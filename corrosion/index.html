@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrosion rate from a polarisation scan | Pooria Moozarm Nia</title>
+<meta name="description" content="Four ways to read a corrosion rate from simulated polarisation scans of carbon steel. The quick method was off by up to a factor of two.">
+<meta name="author" content="Pooria Moozarm Nia">
+<link rel="canonical" href="https://pooriamn.github.io/corrosion/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Pooria Moozarm Nia"><meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Corrosion rate from a polarisation scan"><meta property="og:description" content="Four ways to read a corrosion rate from simulated polarisation scans of carbon steel. The quick method was off by up to a factor of two."><meta property="og:url" content="https://pooriamn.github.io/corrosion/">
+<meta property="og:image" content="https://pooriamn.github.io/assets/og-corrosion.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Corrosion rate from a polarisation scan">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@pooriamn">
+<meta name="theme-color" content="#f3f6f5" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0c171c" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/fira-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Corrosion rate from a polarisation scan", "description": "Four ways to read a corrosion rate from simulated polarisation scans of carbon steel. The quick method was off by up to a factor of two.", "url": "https://pooriamn.github.io/corrosion/", "author": {"@id": "https://pooriamn.github.io/#person"}, "dateModified": "2026-12-31", "inLanguage": "en-GB", "image": "https://pooriamn.github.io/assets/og-corrosion.png", "isBasedOn": "https://doi.org/10.5281/zenodo.24407002"}, {"@type": "Person", "@id": "https://pooriamn.github.io/#person", "name": "Pooria Moozarm Nia", "url": "https://pooriamn.github.io/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pooriamn.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Corrosion rate from a polarisation scan", "item": "https://pooriamn.github.io/corrosion/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="w">
+<header class="bar"><a class="me" href="../">Pooria Moozarm Nia</a><nav aria-label="Main"><a href="../#work" aria-current=page>Work</a><a href="../publications/">Papers</a><a href="../#about">About</a><a href="../#contact">Contact</a></nav></header>
+<main id="main">
+<article><header><p class="tag">Simulated data, known answer</p><h1>Corrosion rate from a polarisation scan</h1><p>The scan takes twenty minutes and the software gives a rate in seconds. Most of the error comes in at that last step.</p></header><section class="step"><h2>Question</h2><div><p>When can Tafel extrapolation and polarisation resistance be trusted on carbon steel?</p></div></section><section class="step"><h2>Method</h2><div><p>Simulated scans of three cases with a known corrosion current: deaerated acid (50.0 µA cm⁻²), aerated chloride (28.9 µA cm⁻²), and the same chloride with 800 Ω cm² of solution resistance. Four common estimates are made from each scan.</p></div></section><section class="step"><h2>Result</h2><div><figure><svg class="plot" id="corr" role="img" aria-labelledby="ct"><title id="ct">Estimated corrosion rate divided by the true rate for four methods in three cases. The numbers are in the table.</title></svg><p class="needs"></p><figcaption>Circle: deaerated acid. Square: aerated chloride. Diamond: the same chloride in poorly conducting water. The thick line is the true rate. Half and double lie equally far from it.</figcaption></figure><div class="scroll" tabindex="0" role="region" aria-label="The same numbers"><table><caption>The same numbers</caption><thead><tr><th scope=col>Estimate divided by the true rate</th><th scope=col class="n">Acid</th><th scope=col class="n">Aerated</th><th scope=col class="n">Low conductivity</th></tr></thead><tbody><tr><th scope=row>Tafel extrapolation</th><td class="n">0.96</td><td class="n">0.81</td><td class="n">0.67</td></tr><tr><th scope=row>Polarisation resistance, B = 26 mV</th><td class="n">1.52</td><td class="n">0.88</td><td class="n">0.49</td></tr><tr><th scope=row>Polarisation resistance, B from the scan</th><td class="n">1.00</td><td class="n">0.93</td><td class="n">1.17</td></tr><tr><th scope=row>Fit of the whole curve</th><td class="n">1.00</td><td class="n">1.00</td><td class="n">1.03</td></tr></tbody></table></div><p>In aerated water the steel corrodes about as fast as oxygen can reach it. A straight line through that branch has no kinetic meaning, and the fitted slope of more than a volt per decade gives it away.</p><p>The 1.17 in the last column looks acceptable, but it comes from two errors that partly cancel. I would not rely on it.</p></div></section><section class="step"><h2>What helps</h2><div><ul><li>measure the solution resistance and take it off before using the formula</li><li>check whether the cathodic branch is limited by transport</li><li>fit the whole curve when either is in doubt</li></ul></div></section><section class="step"><h2>Where it stops</h2><div><div class="limits"><p>Uniform corrosion only. Pitting, films, galvanic contact and changes over days are not in the model. The study makes no comparison with mass loss on real steel.</p></div></div></section><section class="step"><h2>Run it yourself</h2><div><p><a href="https://github.com/pooriamn/electrochem-toolkit/tree/main/studies/corrosion">Code, figure and numbers on GitHub</a>. Cite the toolkit as <a href="https://doi.org/10.5281/zenodo.24407002">doi:10.5281/zenodo.24407002</a>.</p><pre tabindex="0" aria-label="Commands"><code>git clone https://github.com/pooriamn/electrochem-toolkit
+cd electrochem-toolkit
+python -m pip install ".[advanced]"
+python studies/corrosion/run.py</code></pre></div></section></article>
+</main>
+<footer><span>Pooria Moozarm Nia, London</span><span>No cookies, no tracking. <a href="https://github.com/pooriamn/pooriamn.github.io">Source of this site</a></span></footer>
+</div>
+<script src="../assets/figures.js" data-figures="../data/figures.json" defer></script>
+</body>
+</html>

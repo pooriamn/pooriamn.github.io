@@ -1,0 +1,276 @@
+{
+ "checked": "2026-12-31",
+ "source": "Scite index by author name, duplicates removed",
+ "papers": [
+  {
+   "title": "Aluminum composite powder as an additive in epoxy coatings for enhancement of corrosion protection of carbon steel",
+   "journal": "Journal of Central South University",
+   "year": 2024,
+   "doi": "10.1007/s11771-024-5596-5",
+   "first": false,
+   "topic": "Corrosion and coatings",
+   "kind": "journal"
+  },
+  {
+   "title": "Plant‐assisted synthesis of Fe3O4 nanoparticles for catalytic degradation of methyl orange dye and electrochemical sensing of nitrite",
+   "journal": "Electroanalysis",
+   "year": 2024,
+   "doi": "10.1002/elan.202300422",
+   "first": false,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "Tetraethylenepentamine-containing adsorbent with optimized amination efficiency based on grafted polyolefin microfibrous substrate for CO2 adsorption",
+   "journal": "Arabian Journal of Chemistry",
+   "year": 2021,
+   "doi": "10.1016/j.arabjc.2021.103067",
+   "first": false,
+   "topic": "Other materials",
+   "kind": "journal"
+  },
+  {
+   "title": "Electrocatalytic activity of starch/Fe3O4/zeolite bionanocomposite for oxygen reduction reaction",
+   "journal": "Arabian Journal of Chemistry",
+   "year": 2020,
+   "doi": "10.1016/j.arabjc.2017.10.014",
+   "first": false,
+   "topic": "Electrode materials and catalysis",
+   "kind": "journal"
+  },
+  {
+   "title": "Phosphoric acid doped composite proton exchange membrane for hydrogen production in medium-temperature copper chloride electrolysis",
+   "journal": "International Journal of Hydrogen Energy",
+   "year": 2020,
+   "doi": "10.1016/j.ijhydene.2019.10.030",
+   "first": false,
+   "topic": "Flow batteries and membranes",
+   "kind": "journal"
+  },
+  {
+   "title": "Polypyrrole-Chitosan-CaFe2O4 Layer Sensor for Detection of Anionic and Cationic Dye Using Surface Plasmon Resonance",
+   "journal": "International Journal of Polymer Science",
+   "year": 2020,
+   "doi": "10.1155/2020/3489509",
+   "first": false,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "Surface Plasmon Resonance Sensor Based on Polypyrrole–Chitosan–BaFe2O4 Nanocomposite Layer to Detect the Sugar",
+   "journal": "Applied Sciences",
+   "year": 2020,
+   "doi": "10.3390/app10082855",
+   "first": false,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "Electrodeposited reduced graphene oxide as a highly efficient and low-cost electrocatalyst for vanadium redox flow batteries",
+   "journal": "Electrochimica Acta",
+   "year": 2019,
+   "doi": "10.1016/j.electacta.2018.11.109",
+   "first": true,
+   "topic": "Flow batteries and membranes",
+   "kind": "journal"
+  },
+  {
+   "title": "Electrooxidation of nitrite based on green synthesis of gold nanoparticles using Hibiscus sabdariffa leaves",
+   "journal": "Journal of the Taiwan Institute of Chemical Engineers",
+   "year": 2019,
+   "doi": "10.1016/j.jtice.2018.09.021",
+   "first": false,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "GO-modified membranes for vanadium redox flow battery",
+   "journal": "E3S Web of Conferences",
+   "year": 2019,
+   "doi": "10.1051/e3sconf/20199001004",
+   "first": false,
+   "topic": "Flow batteries and membranes",
+   "kind": "conference"
+  },
+  {
+   "title": "Novel polyolefin based alkaline polymer electrolyte membrane for vanadium redox flow batteries",
+   "journal": "Journal of Power Sources",
+   "year": 2019,
+   "doi": "10.1016/j.jpowsour.2019.03.108",
+   "first": false,
+   "topic": "Flow batteries and membranes",
+   "kind": "journal"
+  },
+  {
+   "title": "Self-assembled Prussian blue–polypyrrole nanocomposites for energy storage application",
+   "journal": "Journal of Applied Electrochemistry",
+   "year": 2019,
+   "doi": "10.1007/s10800-019-01310-5",
+   "first": false,
+   "topic": "Electrode materials and catalysis",
+   "kind": "journal"
+  },
+  {
+   "title": "The optimization of effective parameters for electrodeposition of reduced graphene oxide through Taguchi method to evaluate the charge transfer",
+   "journal": "Measurement",
+   "year": 2019,
+   "doi": "10.1016/j.measurement.2019.02.015",
+   "first": true,
+   "topic": "Electrode materials and catalysis",
+   "kind": "journal"
+  },
+  {
+   "title": "Comparative study on the corrosion and wear behavior of plasma-sprayed vs. high velocity oxygen fuel-sprayed Al8Si20BN ceramic coatings",
+   "journal": "Ceramics International",
+   "year": 2018,
+   "doi": "10.1016/j.ceramint.2018.03.275",
+   "first": false,
+   "topic": "Corrosion and coatings",
+   "kind": "journal"
+  },
+  {
+   "title": "Electro‐Catalytic Behavior of Silver Nanoparticles Embedded in Potato and Tapioca Starch for Oxygen Reduction Reaction",
+   "journal": "Starch",
+   "year": 2018,
+   "doi": "10.1002/star.201800038",
+   "first": false,
+   "topic": "Electrode materials and catalysis",
+   "kind": "journal"
+  },
+  {
+   "title": "Self-assembled heteropolyacid on nitrogen-enriched carbon nanofiber for vanadium flow batteries",
+   "journal": "Nanoscale",
+   "year": 2018,
+   "doi": "10.1039/c8nr02450b",
+   "first": false,
+   "topic": "Flow batteries and membranes",
+   "kind": "journal"
+  },
+  {
+   "title": "Tunable Electrochemical Approach for Reduction of Graphene Oxide: Taguchi-Assisted Chemical and Structural Optimization",
+   "journal": "Journal of The Electrochemical Society",
+   "year": 2018,
+   "doi": "10.1149/2.0031810jes",
+   "first": true,
+   "topic": "Electrode materials and catalysis",
+   "kind": "journal"
+  },
+  {
+   "title": "Facile one-step electrochemical deposition of copper nanoparticles and reduced graphene oxide as nonenzymatic hydrogen peroxide sensor",
+   "journal": "Applied Surface Science",
+   "year": 2017,
+   "doi": "10.1016/j.apsusc.2017.04.043",
+   "first": true,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "Facile self-assembled Prussian blue-polypyrrole nanocomposites on glassy carbon: Comparative synthesis methods and its electrocatalytic reduction towards H2O2",
+   "journal": "Electrochimica Acta",
+   "year": 2017,
+   "doi": "10.1016/j.electacta.2017.06.083",
+   "first": false,
+   "topic": "Electrode materials and catalysis",
+   "kind": "journal"
+  },
+  {
+   "title": "Flexible supercapacitor based on electrochemically synthesized pyrrole formyl pyrrole copolymer coated on carbon microfibers",
+   "journal": "Applied Surface Science",
+   "year": 2016,
+   "doi": "10.1016/j.apsusc.2016.03.106",
+   "first": false,
+   "topic": "Electrode materials and catalysis",
+   "kind": "journal"
+  },
+  {
+   "title": "A novel method for fabricating Fe2+ ion selective sensor using polypyrrole and sodium dodecyl sulfate based on carbon screen-printed electrode",
+   "journal": "Measurement",
+   "year": 2015,
+   "doi": "10.1016/j.measurement.2015.03.030",
+   "first": false,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "A novel non-enzymatic H2O2 sensor based on polypyrrole nanofibers–silver nanoparticles decorated reduced graphene oxide nano composites",
+   "journal": "Applied Surface Science",
+   "year": 2015,
+   "doi": "10.1016/j.apsusc.2015.01.189",
+   "first": true,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "Electrodeposition of copper oxide/polypyrrole/reduced graphene oxide as a nonenzymatic glucose biosensor",
+   "journal": "Sensors and Actuators B: Chemical",
+   "year": 2015,
+   "doi": "10.1016/j.snb.2014.11.072",
+   "first": true,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "Hydrogen peroxide sensor: Uniformly decorated silver nanoparticles on polypyrrole for wide detection range",
+   "journal": "Applied Surface Science",
+   "year": 2015,
+   "doi": "10.1016/j.apsusc.2015.10.026",
+   "first": true,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "Morphology and electrical properties of electrochemically synthesized pyrrole–formyl pyrrole copolymer",
+   "journal": "Applied Surface Science",
+   "year": 2015,
+   "doi": "10.1016/j.apsusc.2015.09.115",
+   "first": false,
+   "topic": "Electrode materials and catalysis",
+   "kind": "journal"
+  },
+  {
+   "title": "Nanocomposites of nitrogen-doped graphene decorated with a palladium silver bimetallic alloy for use as a biosensor for methotrexate detection",
+   "journal": "RSC Advances",
+   "year": 2015,
+   "doi": "10.1039/c5ra18109g",
+   "first": false,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "One-Step Electrodeposition of Polypyrrole-Copper Nano Particles for H2O2 Detection",
+   "journal": "Journal of The Electrochemical Society",
+   "year": 2015,
+   "doi": "10.1149/2.0481603jes",
+   "first": true,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "One-Step Synthesis of Different Silver-Polyaniline Composite Morphologies for Enzymless Hydrogen Peroxide Detection",
+   "journal": "Journal of The Electrochemical Society",
+   "year": 2015,
+   "doi": "10.1149/2.0981507jes",
+   "first": false,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "One-step hydrothermal green synthesis of silver nanoparticle-carbon nanotube reduced-graphene oxide composite and its application as hydrogen peroxide sensor",
+   "journal": "Sensors and Actuators B: Chemical",
+   "year": 2015,
+   "doi": "10.1016/j.snb.2014.11.074",
+   "first": false,
+   "topic": "Sensors",
+   "kind": "journal"
+  },
+  {
+   "title": "One-step preparation of silver–polyaniline nanotube composite for non-enzymatic hydrogen peroxide detection",
+   "journal": "Applied Surface Science",
+   "year": 2015,
+   "doi": "10.1016/j.apsusc.2015.04.184",
+   "first": false,
+   "topic": "Sensors",
+   "kind": "journal"
+  }
+ ]
+}

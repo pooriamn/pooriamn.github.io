@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One sweep, six Tafel slopes | Pooria Moozarm Nia</title>
+<meta name="description" content="A simulated hydrogen evolution sweep analysed six ways. The best-looking straight line doubled the Tafel slope, with R² of 0.989.">
+<meta name="author" content="Pooria Moozarm Nia">
+<link rel="canonical" href="https://pooriamn.github.io/tafel/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Pooria Moozarm Nia"><meta property="og:locale" content="en_GB">
+<meta property="og:title" content="One sweep, six Tafel slopes"><meta property="og:description" content="A simulated hydrogen evolution sweep analysed six ways. The best-looking straight line doubled the Tafel slope, with R² of 0.989."><meta property="og:url" content="https://pooriamn.github.io/tafel/">
+<meta property="og:image" content="https://pooriamn.github.io/assets/og-tafel.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="One sweep, six Tafel slopes">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@pooriamn">
+<meta name="theme-color" content="#f3f6f5" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0c171c" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/fira-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "One sweep, six Tafel slopes", "description": "A simulated hydrogen evolution sweep analysed six ways. The best-looking straight line doubled the Tafel slope, with R² of 0.989.", "url": "https://pooriamn.github.io/tafel/", "author": {"@id": "https://pooriamn.github.io/#person"}, "dateModified": "2026-12-31", "inLanguage": "en-GB", "image": "https://pooriamn.github.io/assets/og-tafel.png", "isBasedOn": "https://doi.org/10.5281/zenodo.24407002"}, {"@type": "Person", "@id": "https://pooriamn.github.io/#person", "name": "Pooria Moozarm Nia", "url": "https://pooriamn.github.io/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pooriamn.github.io/"}, {"@type": "ListItem", "position": 2, "name": "One sweep, six Tafel slopes", "item": "https://pooriamn.github.io/tafel/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="w">
+<header class="bar"><a class="me" href="../">Pooria Moozarm Nia</a><nav aria-label="Main"><a href="../#work" aria-current=page>Work</a><a href="../publications/">Papers</a><a href="../#about">About</a><a href="../#contact">Contact</a></nav></header>
+<main id="main">
+<article><header><p class="tag">Simulated data, known answer</p><h1>One sweep, six Tafel slopes</h1><p>A Tafel slope is often quoted to the nearest millivolt and then used to argue for a mechanism. How much of it comes from the analysis?</p></header><section class="step"><h2>Question</h2><div><p>How far do common choices in the analysis move the slope, when the right answer is known?</p></div></section><section class="step"><h2>Method</h2><div><p>One simulated hydrogen evolution sweep: Butler–Volmer kinetics with a true slope of 118.3 mV per decade, 2 Ω cm² of ohmic resistance, a charging current and 1 percent noise. The same sweep is analysed in six ways that appear in papers.</p></div></section><section class="step"><h2>Try it</h2><div><figure><svg class="plot" id="tafel" role="img" aria-labelledby="tt"><title id="tt">Tafel plot of the simulated sweep with the chosen window, the fitted line and the true line</title></svg>
+<div class="dial"><label for="t0">Window starts at</label><input id="t0" type="range" min="-2" max="1.4" step="0.05" value="1"><output id="t0o" for="t0"></output><label for="t1">Width</label><input id="t1" type="range" min="0.3" max="1.5" step="0.1" value="0.7"><output id="t1o" for="t1"></output></div>
+<p class="read needs" id="tout" aria-live="polite"></p>
+<div class="filter" style="margin:1rem 0 0"><button type="button" data-set="1,0.7">10 to 50</button><button type="button" data-set="0,1">1 to 10</button><button type="button" data-set="-1,1">0.1 to 1</button></div>
+<figcaption>Choose a window as you would on your own data. The line is a least-squares fit in your browser to the sweep that the study simulated.</figcaption></figure></div></section><section class="step"><h2>Result</h2><div><div class="scroll" tabindex="0" role="region" aria-label="Six analyses of one sweep"><table><caption>Six analyses of one sweep</caption><thead><tr><th scope=col>Method</th><th scope=col class="n">Slope, mV/dec</th><th scope=col class="n">R² of the line</th></tr></thead><tbody><tr><th scope=row>Raw data, 10 to 50 mA cm⁻²</th><td class="n">232</td><td class="n">0.9892</td></tr><tr><th scope=row>Raw data, 1 to 10 mA cm⁻²</th><td class="n">136</td><td class="n">0.9985</td></tr><tr><th scope=row>85 % compensated by the instrument</th><td class="n">121</td><td class="n">0.9998</td></tr><tr><th scope=row>Corrected afterwards, resistance 5 % too high</th><td class="n">118</td><td class="n">0.9997</td></tr><tr><th scope=row>Plateau of the slope plot</th><td class="n">118.5</td><td class="n">no line</td></tr><tr><th scope=row>Fit of the whole sweep</th><td class="n">118.4</td><td class="n">no line</td></tr></tbody></table></div><p>R² gave no warning. The line with twice the true slope still had 0.989. A plot of the local slope shows the fault at once, because the uncorrected curve never settles.</p></div></section><section class="step"><h2>What I would report</h2><div><ul><li>the corrected slope plot and the current range of its plateau</li><li>how the resistance was measured, and the scan rate</li><li>no single number when there is no plateau</li></ul></div></section><section class="step"><h2>Where it stops</h2><div><div class="limits"><p>The reaction has a single step and the slope is constant. Real hydrogen evolution on nickel has coverage effects, bubbles and a catalyst that can change during the sweep. A slope that moves with potential can then be real.</p></div></div></section><section class="step"><h2>Run it yourself</h2><div><p><a href="https://github.com/pooriamn/electrochem-toolkit/tree/main/studies/tafel-analysis">Code, figure and numbers on GitHub</a>. Cite the toolkit as <a href="https://doi.org/10.5281/zenodo.24407002">doi:10.5281/zenodo.24407002</a>.</p><pre tabindex="0" aria-label="Commands"><code>git clone https://github.com/pooriamn/electrochem-toolkit
+cd electrochem-toolkit
+python -m pip install ".[advanced]"
+python studies/tafel-analysis/run.py</code></pre></div></section></article>
+</main>
+<footer><span>Pooria Moozarm Nia, London</span><span>No cookies, no tracking. <a href="https://github.com/pooriamn/pooriamn.github.io">Source of this site</a></span></footer>
+</div>
+<script src="../assets/figures.js" data-figures="../data/figures.json" defer></script>
+</body>
+</html>
